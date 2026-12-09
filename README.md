@@ -277,7 +277,7 @@ Three systems where the interesting problem wasn't the model — it was making t
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api?username=MRMANASRAKHOLIA&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=2DD4BF&icon_color=6366F1&text_color=C9D1D9" alt="GitHub statistics" />
+  <img width="48%" src="https://grs-eta-seven.vercel.app/api?username=MRMANASRAKHOLIA&show_icons=true&include_all_commits=true&count_private=true&rank_icon=github&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=2DD4BF&icon_color=6366F1&text_color=C9D1D9" alt="GitHub statistics" />
   <img width="51%" src="https://streak-stats.demolab.com?user=MRMANASRAKHOLIA&theme=tokyonight&hide_border=true&background=00000000&ring=2DD4BF&fire=6366F1&currStreakLabel=2DD4BF&sideLabels=C9D1D9&dates=6E7681" alt="Contribution streak" />
 </div>
 
@@ -286,8 +286,8 @@ Three systems where the interesting problem wasn't the model — it was making t
 </div>
 
 <div align="center">
-  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=MRMANASRAKHOLIA&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=2DD4BF&text_color=C9D1D9" alt="Most used languages" />
-  <img width="56%" src="https://github-readme-activity-graph.vercel.app/graph?username=MRMANASRAKHOLIA&bg_color=00000000&color=2DD4BF&line=6366F1&point=2DD4BF&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
+  <img width="42%" src="https://grs-eta-seven.vercel.app/api/top-langs/?username=MRMANASRAKHOLIA&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=00000000&title_color=2DD4BF&text_color=C9D1D9" alt="Most used languages" />
+  <img width="56%" src="https://activity-graph-beta.vercel.app/graph?username=MRMANASRAKHOLIA&bg_color=00000000&color=2DD4BF&line=6366F1&point=2DD4BF&area=true&hide_border=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" />
 </div>
 
 <br />
