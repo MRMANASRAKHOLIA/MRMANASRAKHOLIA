@@ -42,6 +42,11 @@
 
 I'm an **Integrated B.Tech (CSE) + MBA** student at **Nirma University** — deliberately trained on both sides of the table: the **technical** (algorithms, systems, ML) and the **business** (markets, valuation, strategy). I care less about demo notebooks and more about systems that hold up against real, messy data.
 
+<div align="center">
+  <br />
+  <img src="./assets/systems-matrix.svg" alt="Manas Rakholia — Decision Systems Matrix" width="100%" />
+</div>
+
 ```text
 Focus        →  Quantitative Finance · FinTech · Applied ML · Business Analytics
 Working on   →  Explainable fraud/scam detection · Regional market & event intelligence

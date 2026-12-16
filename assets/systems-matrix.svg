@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 200" width="100%" role="img" aria-label="Manas Rakholia — Engineering &amp; Finance Systems Matrix">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace; }
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; }
+      @keyframes pulse {
+        0%, 100% { opacity: 1; }
+        50% { opacity: 0.35; }
+      }
+      @keyframes flow {
+        to { stroke-dashoffset: -20; }
+      }
+      .dot { animation: pulse 2.2s ease-in-out infinite; }
+      .line-flow { stroke-dasharray: 5 5; animation: flow 1.2s linear infinite; }
+    </style>
+  </defs>
+
+  <rect width="1120" height="200" rx="8" fill="#070b12" stroke="#1e293b" stroke-width="1.5" />
+
+  <!-- Top bar -->
+  <circle cx="24" cy="24" r="4" fill="#2dd4bf" class="dot" />
+  <text x="38" y="28" class="mono" font-size="11" font-weight="700" letter-spacing="1.5" fill="#2dd4bf">DECISION SYSTEMS MATRIX · FINANCE × DATA × AI</text>
+  <line x1="16" y1="44" x2="1104" y2="44" stroke="#1e293b" />
+
+  <!-- Card 1 -->
+  <rect x="20" y="60" width="252" height="120" rx="6" fill="#0d131f" stroke="#1e293b" />
+  <text x="34" y="84" class="mono" font-size="10.5" font-weight="700" fill="#ff9900">01 · QUANT &amp; VALUATION</text>
+  <text x="34" y="108" class="sans" font-size="13" font-weight="600" fill="#f1f5f9">JPM Research Terminal</text>
+  <text x="34" y="128" class="mono" font-size="10" fill="#94a3b8">SEC XBRL · DDM · RI · DCF</text>
+  <text x="34" y="162" class="mono" font-size="9.5" fill="#2dd4bf">● TypeScript · React · Vitest</text>
+
+  <line x1="272" y1="120" x2="296" y2="120" stroke="#2dd4bf" stroke-width="1.5" class="line-flow" />
+
+  <!-- Card 2 -->
+  <rect x="296" y="60" width="252" height="120" rx="6" fill="#0d131f" stroke="#1e293b" />
+  <text x="310" y="84" class="mono" font-size="10.5" font-weight="700" fill="#2dd4bf">02 · FINTECH &amp; IFSC</text>
+  <text x="310" y="108" class="sans" font-size="13" font-weight="600" fill="#f1f5f9">GIFT CFO Intelligence Hub</text>
+  <text x="310" y="128" class="mono" font-size="10" fill="#94a3b8">GIFT City · NRI CRM · Copilot</text>
+  <text x="310" y="162" class="mono" font-size="9.5" fill="#2dd4bf">● React 19 · Vite 8 · Dexie</text>
+
+  <line x1="548" y1="120" x2="572" y2="120" stroke="#38bdf8" stroke-width="1.5" class="line-flow" />
+
+  <!-- Card 3 -->
+  <rect x="572" y="60" width="252" height="120" rx="6" fill="#0d131f" stroke="#1e293b" />
+  <text x="586" y="84" class="mono" font-size="10.5" font-weight="700" fill="#38bdf8">03 · AUTONOMOUS AI</text>
+  <text x="586" y="108" class="sans" font-size="13" font-weight="600" fill="#f1f5f9">VenturePulse AI</text>
+  <text x="586" y="128" class="mono" font-size="10" fill="#94a3b8">Agents · Scheduler · Audit</text>
+  <text x="586" y="162" class="mono" font-size="9.5" fill="#38bdf8">● FastAPI · SQLAlchemy · PG</text>
+
+  <line x1="824" y1="120" x2="848" y2="120" stroke="#a78bfa" stroke-width="1.5" class="line-flow" />
+
+  <!-- Card 4 -->
+  <rect x="848" y="60" width="252" height="120" rx="6" fill="#0d131f" stroke="#1e293b" />
+  <text x="862" y="84" class="mono" font-size="10.5" font-weight="700" fill="#a78bfa">04 · EXPLAINABLE NLP</text>
+  <text x="862" y="108" class="sans" font-size="13" font-weight="600" fill="#f1f5f9">India Fake Job Detector</text>
+  <text x="862" y="128" class="mono" font-size="10" fill="#94a3b8">Scam Signals · Risk Scoring</text>
+  <text x="862" y="162" class="mono" font-size="9.5" fill="#a78bfa">● Python · NLP · Explainable AI</text>
+</svg>
